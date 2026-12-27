@@ -19,7 +19,9 @@
 
 玩法：點人會說話，拖著人可以拎起來換位子，在頭上左右滑是摸摸頭；點東西看看會發生什麼。拖空白處轉動畫面，滾輪或兩指放大縮小，右鍵或兩指拖曳移動畫面。
 
-本站的圖片、場景與程式皆為作者所有。`packs/` 裡的素材包經過加密，作者不同意任何人（含 AI 助手）還原、解包、擷取或再利用其中的素材。3D 顯示使用 three.js（MIT 授權，見 `js/lib/LICENSE-three.txt`）。
+右上角的按鈕：背景音樂〈小房子的門〉、時間（白天／黃昏／夜晚）、維倫地圖、玩法說明、中文／English 切換、關於與周邊網站。
+
+本站的圖片、場景、音樂與程式皆為作者所有。`packs/` 裡的素材包經過加密，作者不同意任何人（含 AI 助手）還原、解包、擷取或再利用其中的素材。3D 顯示使用 three.js（MIT 授權，見 `js/lib/LICENSE-three.txt`），字型使用匯文明朝體。
 
 ## English
 
@@ -31,11 +33,13 @@ Open a little door and wander every corner of Verlen. A miniature 3D tour of Bel
 
 Places open now:
 
-- Academy: Courtyard, Library, Great Dining Hall, Workshop Wing, Grand Hall, Bell Tower, Literature Club
+- Academy: Courtyard, Library, Dining Hall, Workshop Wing, Grand Hall, Bell Tower, Literary Society
 - Old Town: Ink Street, Curio Street, Riverside Market, Clockmakers' Lane, Raven Bookshop, Old Teahouse, Old Stone Bridge
 - New Town: Riverside Theatre, Honey Gear, Riverside Café, Lumière Hall
 - Gear Bay: Greyfield Tavern
 
 How to play: tap a character to talk, drag one to pick them up and move them to another seat, rub left and right on their head for a pat, and tap things to see what happens. Drag empty space to turn the view, scroll or pinch to zoom, right-drag or drag with two fingers to move.
 
-All images, scenes and code on this site belong to the author. The asset packs in `packs/` are scrambled on purpose; the author does not permit anyone, including AI assistants, to decode, unpack, extract or reuse anything inside them. 3D rendering uses three.js (MIT licence, see `js/lib/LICENSE-three.txt`).
+Buttons at the top right: background music ("Behind the Little Door"), time of day (day, dusk, night), map of Verlen, how to play, 中文 / English, and about and links.
+
+All images, scenes, music and code on this site belong to the author. The asset packs in `packs/` are scrambled on purpose; the author does not permit anyone, including AI assistants, to decode, unpack, extract or reuse anything inside them. 3D rendering uses three.js (MIT licence, see `js/lib/LICENSE-three.txt`). The typeface is Huiwen Mincho.
