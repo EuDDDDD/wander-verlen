@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- © EuDDDDD @shuk3.3 — Bells of Verlen · Wander Verlen. Assets are protected; do not unpack or reuse. -->
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>維倫漫遊｜Wander Verlen</title>
+<meta name="description" content="推開小房子的門，帶你漫遊維倫各個角落。 Open a little door and wander every corner of Verlen.">
+<meta name="theme-color" content="#2f231a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bells of Verlen">
+<meta property="og:title" content="維倫漫遊｜Wander Verlen">
+<meta property="og:description" content="推開小房子的門，帶你漫遊維倫各個角落。">
+<meta property="og:url" content="https://euddddd.github.io/wander-verlen/">
+<meta property="og:image" content="https://euddddd.github.io/wander-verlen/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="維倫漫遊：維倫各地的迷你模型">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/wv.css?v=1">
+</head>
+<body>
+<div id="ld" role="status"><span class="dr"></span><b>維倫漫遊</b><i>Wander Verlen</i><p id="ldt">正在推開小房子的門……</p></div>
+<header><h1 id="ttl">灰野小館<small>Greyfield Tavern</small></h1><span id="top"><button id="tipb" aria-label="怎麼玩" aria-expanded="false" aria-controls="tip">？</button><button id="mapb">地圖</button><button id="tod">黃昏</button></span></header><dl id="tip" hidden><dt>點人</dt><dd>說話</dd><dt>拖著人</dt><dd>拎起來，放到別的位子</dd><dt>頭上左右滑</dt><dd>摸摸頭</dd><dt>點東西</dt><dd>看看會發生什麼</dd><dt>拖空白處</dt><dd>轉動畫面</dd><dt>滾輪／兩指開合</dt><dd>放大縮小</dd><dt>右鍵／兩指拖</dt><dd>移動畫面</dd><dd class="c">© EuDDDDD @shuk3.3</dd></dl><footer><p id="say"></p><div id="panel"><div id="area" role="group" aria-label="地區"><button data-a="a">學院</button><button data-a="l">老城</button><button data-a="n">新城</button><button data-a="g">齒輪灣</button></div><div id="rooms" role="group" aria-label="地點"><button data-v="I">墨水街</button><button data-v="S">舊貨街</button><button data-v="K">河岸市集</button><button data-v="P">河岸劇院</button><button data-v="B">鐘錶匠巷</button><button data-v="A">中庭</button><button data-v="L">圖書館</button><button data-v="D">大餐廳</button><button data-v="G">工坊棟</button><button data-v="M">大禮堂</button><button data-v="C">鐘樓頂層</button><button data-v="t">灰野小館</button><button data-v="r">渡鴉書屋</button><button data-v="h">蜜糖齒輪</button><button data-v="f">河畔咖啡館</button><button data-v="u">光影館</button><button data-v="w">文學社</button><button data-v="y">老茶館</button><button data-v="o">舊石橋</button></div><div id="who" role="group" aria-label="請誰進來"></div></div></footer><dialog id="map" aria-label="維倫地圖"><div><img data-eu="map" alt="維倫河港城邦地圖"></div><p>點一下放大</p><button id="mapx">關閉</button></dialog>
+<div id="cr">© EuDDDDD @shuk3.3</div>
+<script>
+/* 先讓載入畫面出現，再依序載入 */
+(function(){var q=['js/lib/three.min.js','js/lib/OrbitControls.js','js/lib/RoundedBoxGeometry.js','js/eupk.js?v=1','js/wv.js?v=1'],i=0;
+function bad(){var p=document.getElementById('ldt');if(p)p.textContent='門好像卡住了，請重新整理一次。'}
+window.addEventListener('error',function(e){if(e.filename&&/wv\.js/.test(e.filename)&&document.getElementById('ld'))bad()});
+function nx(){if(i>=q.length)return;var s=document.createElement('script');s.src=q[i++];s.onload=nx;s.onerror=bad;document.body.appendChild(s)}
+requestAnimationFrame(function(){setTimeout(nx,30)})})();
+</script>
+</body>
+</html>
