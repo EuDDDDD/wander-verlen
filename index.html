@@ -20,7 +20,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="css/wv.css?v=30">
+<link rel="stylesheet" href="css/wv.css?v=31">
 </head>
 <body>
 <div id="ld" role="status"><span class="dr"></span><b>維倫漫遊</b><i>Wander Verlen</i><p id="ldt">正在推開小房子的門……</p></div>
@@ -28,7 +28,7 @@
 <script>
 /* 先讓載入畫面出現，再依序載入 */
 (function(){var L;try{L=localStorage.getItem('wv_lang')}catch(e){}var m=/[?&]lang=(zh|en)/.exec(location.search);if(m)L=m[1];var E=L?L==='en':!/^zh/i.test(navigator.language||'zh');if(E){document.documentElement.lang='en';document.getElementById('ldt').textContent='Opening a little door...'}
-var q=['js/lib/three.min.js','js/lib/OrbitControls.js','js/lib/RoundedBoxGeometry.js','js/eupk.js?v=30','js/wv.js?v=30'],i=0;
+var q=['js/lib/three.min.js','js/lib/OrbitControls.js','js/lib/RoundedBoxGeometry.js','js/eupk.js?v=31','js/wv.js?v=31'],i=0;
 function bad(){var p=document.getElementById('ldt');if(p)p.textContent=E?'The door seems stuck. Please reload the page.':'門好像卡住了，請重新整理一次。'}
 window.addEventListener('error',function(e){if(e.filename&&/wv\.js/.test(e.filename)&&document.getElementById('ld'))bad()});
 function nx(){if(i>=q.length)return;var s=document.createElement('script');s.src=q[i++];s.onload=nx;s.onerror=bad;document.body.appendChild(s)}
