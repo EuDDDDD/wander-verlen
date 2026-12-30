@@ -15,10 +15,12 @@
   function load(name, n) {
     if (packs[name]) return packs[name];
     var retry = function (e) { delete packs[name]; n = (n || 0) + 1; if (n > 4) throw e; return new Promise(function (r) { setTimeout(r, 1500 * n); }).then(function () { return load(name, n); }); };
-    return packs[name] = fetch(BASE + name + '.dat?v=' + VER).then(function (r) {
+    var ac = window.AbortController ? new AbortController() : null, tm = ac && setTimeout(function () { ac.abort(); }, 20000 + 15000 * (n || 0));
+    return packs[name] = fetch(BASE + name + '.dat?v=' + VER, ac ? { signal: ac.signal } : {}).then(function (r) {
       if (!r.ok) throw new Error('pack ' + name);
       return r.arrayBuffer();
     }).then(function (buf) {
+      clearTimeout(tm);
       var a = new Uint8Array(buf), x = seed(name);
       if (a[0] === 35) a = a.subarray(a.indexOf(10) + 1);
       for (var i = 0; i !== a.length; i++) { x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0; a[i] ^= x & 255; }
